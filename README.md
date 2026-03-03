@@ -1,2 +1,8 @@
+# My Project
+The purpose is to learn more about git commands
 
-For training purpose 
+## Features
+Not many features to add for now
+
+### Installation
+*installation is simple*
